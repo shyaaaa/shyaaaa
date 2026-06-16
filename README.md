@@ -70,7 +70,7 @@ current_focus = {
 
 <!-- GitHub Streak -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Akkshita06&theme=tokyo-night&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=shyaaaa&theme=tokyo-night&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -85,13 +85,13 @@ current_focus = {
 ## 🤝 Let's Connect
 
 <p align="left">
-  <a href="https://linkedin.com/in/YOUR_HANDLE">
+  <a href="https://linkedin.com/in/akshhaya-isa-b90019295/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:akshhaya.official@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://github.com/Akkshita06">
+  <a href="https://github.com/shyaaaa">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
